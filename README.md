@@ -23,9 +23,6 @@
 ![Markdown](https://img.shields.io/badge/-Markdown-333333?style=flat&logo=markdown)
 
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=02Moon&show_icons=true&theme=tokyonight)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=02Moon&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/02Moon/02Moon/blob/main/assets%20/github-contribution-grid-snake.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/02Moon/02Moon/blob/main/assets%20/github-contribution-grid-snake-dark.svg">
