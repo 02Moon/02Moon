@@ -6,7 +6,7 @@
 </p>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/02Moon/02Moon/tree/559e7d0e9c3de7f9dfdc18baddd50ae3562adaf3/assets/profile-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/02Moon/02Moon/blob/main/assets%20/profile-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://github.com/02Moon/02Moon/tree/559e7d0e9c3de7f9dfdc18baddd50ae3562adaf3/assets/profile-light.svg">
     <img alt="02Moon Profile" src="https://github.com/02Moon/02Moon/tree/559e7d0e9c3de7f9dfdc18baddd50ae3562adaf3/assets/profile-light.svg" width="100%">
   </picture>
