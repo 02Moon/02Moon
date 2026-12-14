@@ -5,11 +5,13 @@
   />
 </p>
 
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/02Moon/02Moon/blob/a3954161720d54ba41f97c137822315f3d75e600/assetss/profile-dark.svg" width="50%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/02Moon/02Moon/blob/a3954161720d54ba41f97c137822315f3d75e600/assetss/profile-dark.svg" width="80%">
     <source media="(prefers-color-scheme: light)" srcset="https://github.com/02Moon/02Moon/blob/a3954161720d54ba41f97c137822315f3d75e600/assetss/profile-light.svg">
     <img alt="02Moon Profile" src="https://github.com/02Moon/02Moon/blob/a3954161720d54ba41f97c137822315f3d75e600/assetss/profile-light.svg" width="50%">
   </picture>
+</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/02Moon/02Moon/blob/main/assets%20/github-contribution-grid-snake-dark.svg">
