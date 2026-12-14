@@ -7,8 +7,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/02Moon/02Moon/blob/main/assets%20/profile-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/02Moon/02Moon/blob/main/assets%20/profile-light.svg" />
     <img alt="02Moon Profile" src="./profile-light.svg" width="100%" />
   </picture>
 </div>
