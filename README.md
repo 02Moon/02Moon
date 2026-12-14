@@ -7,9 +7,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/02Moon/02Moon/blob/a3954161720d54ba41f97c137822315f3d75e600/assetss/profile-dark.svg" width="75%">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/02Moon/02Moon/blob/a3954161720d54ba41f97c137822315f3d75e600/assetss/profile-light.svg" width="75%">
-    <img alt="02Moon Profile" src="https://github.com/02Moon/02Moon/blob/a3954161720d54ba41f97c137822315f3d75e600/assetss/profile-light.svg" width="75%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/02Moon/02Moon/blob/7ed12c28cfe34c4cd0ca024973a44f46e1ae1340/assetss/profile-dark.svg" width="75%">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/02Moon/02Moon/blob/7ed12c28cfe34c4cd0ca024973a44f46e1ae1340/assetss/profile-light.svg" width="75%">
+    <img alt="02Moon Profile" src="https://github.com/02Moon/02Moon/blob/7ed12c28cfe34c4cd0ca024973a44f46e1ae1340/assetss/profile-light.svg" width="75%">
   </picture>
 </div>
 
