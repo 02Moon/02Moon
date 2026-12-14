@@ -6,8 +6,8 @@
 </p>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/02Moon/02Moon/blob/main/assetss%20/profile-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/02Moon/02Moon/blob/main/assetss%20/profile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/02Moon/02Moon/blob/a3954161720d54ba41f97c137822315f3d75e600/assetss/profile-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/02Moon/02Moon/blob/a3954161720d54ba41f97c137822315f3d75e600/assetss/profile-light.svg">
     <img alt="02Moon Profile" src="https://github.com/02Moon/02Moon/blob/main/assetss%20/profile-light.svg" width="100%">
   </picture>
 
